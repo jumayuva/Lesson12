@@ -1,0 +1,104 @@
+
+
+.container{
+    max-width: 1200px;
+    height: 0 auto;
+    padding: 50px;
+}
+
+.home__div{
+    display: flex;
+    gap: 30px;
+}
+.box1{
+width: 200px;
+height: 180px;
+border: 2px solid black;
+
+}
+.box1__img{
+    width: 60px;
+height: 60px;
+margin-left: 80px;
+margin-bottom: 10px;
+}
+.home__account{
+font-family:" Objective"  sans-serif;
+font-weight: 600;
+font-size: 18px;
+color: #0F001A;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.home__text{
+font-family: "Objective" sans-serif;
+font-weight: 400;
+font-size: 16px;
+color: #0F001A;
+line-height: 26px;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.box2{
+    width: 200px;
+height: 180px;
+border: 2px solid black;
+}
+.box2__img{
+        width: 60px;
+height: 60px;
+margin-left: 80px;
+margin-bottom: 10px;
+}
+.home__get{
+    font-family:" Objective"  sans-serif;
+font-weight: 600;
+font-size: 18px;
+color: #0F001A;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+}
+.home__sit{
+    font-family: "Objective" sans-serif;
+font-weight: 400;
+font-size: 16px;
+color: #0F001A;
+line-height: 26px;
+letter-spacing: 0%;
+text-align: center;
+
+
+}
+.box3{
+       width: 200px;
+height: 180px;
+border: 2px solid black;
+}
+.box3__img{
+    width: 60px;
+height: 60px;
+margin-left: 80px;
+margin-bottom: 10px;
+}
+.home__the{
+   font-family:" Objective"  sans-serif;
+font-weight: 600;
+font-size: 18px;
+color: #0F001A;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;  
+}
+.home__text{
+        font-family: "Objective" sans-serif;
+font-weight: 400;
+font-size: 16px;
+color: #0F001A;
+line-height: 26px;
+letter-spacing: 0%;
+text-align: center;
+}
